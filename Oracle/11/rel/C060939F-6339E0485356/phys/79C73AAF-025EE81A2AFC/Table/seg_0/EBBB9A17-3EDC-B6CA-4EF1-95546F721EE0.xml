@@ -1,0 +1,45 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableProxyOraclev12c class="oracle.dbtools.crest.model.design.storage.oracle.v12c.TableProxyOraclev12c" name="GV_QLSV_MONHOC" directorySegmentName="seg_0" id="EBBB9A17-3EDC-B6CA-4EF1-95546F721EE0">
+<createdBy>Khanh</createdBy>
+<createdTime>2025-09-16 07:49:10 UTC</createdTime>
+<ownerDesignName>11</ownerDesignName>
+<schemaObject>727838AF-35BB-6730-C32A-4D37F4A5EDF3</schemaObject>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<segment>18FE913F-7FC1-92C9-2F6E-8CDE619C0CEA</segment>
+<tableSpace>787BB74D-2693-D22F-AB9D-7C3079FF24FD</tableSpace>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<inMemory>NO</inMemory>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="SOCHI" id="36D32A5C-E548-6B75-CF7A-F7C9B79CE186">
+<createdBy>Khanh</createdBy>
+<createdTime>2025-09-16 07:49:11 UTC</createdTime>
+<ownerDesignName>11</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="TENMONHOC" id="72635F52-08CF-78CF-7D8A-CA05AE8FFF62">
+<createdBy>Khanh</createdBy>
+<createdTime>2025-09-16 07:49:11 UTC</createdTime>
+<ownerDesignName>11</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="MAMONHOC" id="99EB5304-DAFB-CBE9-367C-4B6DD9E53155">
+<createdBy>Khanh</createdBy>
+<createdTime>2025-09-16 07:49:11 UTC</createdTime>
+<ownerDesignName>11</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="GV_QLSV_MONHOC_PK" id="3AA3D0BB-DB58-56DF-11D8-871AC70E63D9">
+<createdBy>Khanh</createdBy>
+<createdTime>2025-09-16 07:49:12 UTC</createdTime>
+<ownerDesignName>11</ownerDesignName>
+<schemaObject>727838AF-35BB-6730-C32A-4D37F4A5EDF3</schemaObject>
+<segment>C419DCE1-965B-4DDF-AFCD-FEF90446B6F7</segment>
+<tableSpace>787BB74D-2693-D22F-AB9D-7C3079FF24FD</tableSpace>
+<indexSegment>C419DCE1-965B-4DDF-AFCD-FEF90446B6F7</indexSegment>
+<indexSort>SORTED</indexSort>
+<usingIndex>BY INDEX NAME</usingIndex>
+</PrimaryKey>
+</primaryKeys>
+</TableProxyOraclev12c>

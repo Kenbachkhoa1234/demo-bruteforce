@@ -1,0 +1,67 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableProxyOraclev12c class="oracle.dbtools.crest.model.design.storage.oracle.v12c.TableProxyOraclev12c" name="GV_QLSV_LOPHOC" directorySegmentName="seg_0" id="A2948B63-08CD-5ABD-CF6A-931791E04D97">
+<createdBy>Khanh</createdBy>
+<createdTime>2025-09-16 07:49:10 UTC</createdTime>
+<ownerDesignName>11</ownerDesignName>
+<schemaObject>727838AF-35BB-6730-C32A-4D37F4A5EDF3</schemaObject>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<segment>18FE913F-7FC1-92C9-2F6E-8CDE619C0CEA</segment>
+<tableSpace>787BB74D-2693-D22F-AB9D-7C3079FF24FD</tableSpace>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<inMemory>NO</inMemory>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="GVQUANLI" id="4C59ADEF-1892-8681-5A80-7A9E14DE1467">
+<createdBy>Khanh</createdBy>
+<createdTime>2025-09-16 07:49:11 UTC</createdTime>
+<ownerDesignName>11</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="NAMKETTHUC" id="6DD2AB04-70F4-54D8-236C-D2A31D9E0239">
+<createdBy>Khanh</createdBy>
+<createdTime>2025-09-16 07:49:11 UTC</createdTime>
+<ownerDesignName>11</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LOPTROUONG" id="B7346340-47EA-1DA7-2644-4C65F2F0913C">
+<createdBy>Khanh</createdBy>
+<createdTime>2025-09-16 07:49:11 UTC</createdTime>
+<ownerDesignName>11</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="NAMBATDAU" id="E013DCB6-F3C4-0E04-801B-F53718430923">
+<createdBy>Khanh</createdBy>
+<createdTime>2025-09-16 07:49:11 UTC</createdTime>
+<ownerDesignName>11</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="MALOP" id="E7C9E03E-2525-B31B-C73C-87FA7672FE8C">
+<createdBy>Khanh</createdBy>
+<createdTime>2025-09-16 07:49:11 UTC</createdTime>
+<ownerDesignName>11</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="SISO" id="FF95697D-8FF8-C48B-A905-F32D81072710">
+<createdBy>Khanh</createdBy>
+<createdTime>2025-09-16 07:49:11 UTC</createdTime>
+<ownerDesignName>11</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<foreignKeys>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="FK_LH_GV" id="51167DBA-453E-E2F2-C4DA-51151A2AED2A">
+<createdBy>Khanh</createdBy>
+<createdTime>2025-09-16 07:49:12 UTC</createdTime>
+<ownerDesignName>11</ownerDesignName>
+</ForeignKey>
+</foreignKeys>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="GV_QLSV_LOPHOC_PK" id="94D6586B-F50F-0CBD-DF71-6F198943EA17">
+<createdBy>Khanh</createdBy>
+<createdTime>2025-09-16 07:49:12 UTC</createdTime>
+<ownerDesignName>11</ownerDesignName>
+<schemaObject>727838AF-35BB-6730-C32A-4D37F4A5EDF3</schemaObject>
+<segment>C419DCE1-965B-4DDF-AFCD-FEF90446B6F7</segment>
+<tableSpace>787BB74D-2693-D22F-AB9D-7C3079FF24FD</tableSpace>
+<indexSegment>C419DCE1-965B-4DDF-AFCD-FEF90446B6F7</indexSegment>
+<indexSort>SORTED</indexSort>
+<usingIndex>BY INDEX NAME</usingIndex>
+</PrimaryKey>
+</primaryKeys>
+</TableProxyOraclev12c>

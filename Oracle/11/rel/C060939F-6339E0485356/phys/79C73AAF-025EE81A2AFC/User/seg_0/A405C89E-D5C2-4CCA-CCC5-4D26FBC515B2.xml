@@ -1,0 +1,9 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<UserOraclev10g class="oracle.dbtools.crest.model.design.storage.oracle.v10g.UserOraclev10g" name="QLYSINHVIEN" directorySegmentName="seg_0" id="A405C89E-D5C2-4CCA-CCC5-4D26FBC515B2">
+<sourceConnName>QLYSINHVIEN</sourceConnName>
+<sourceObjName>QLYSINHVIEN</sourceObjName>
+<createdBy>Khanh</createdBy>
+<createdTime>2025-09-16 07:49:10 UTC</createdTime>
+<ownerDesignName>11</ownerDesignName>
+<schemaObject>727838AF-35BB-6730-C32A-4D37F4A5EDF3</schemaObject>
+</UserOraclev10g>

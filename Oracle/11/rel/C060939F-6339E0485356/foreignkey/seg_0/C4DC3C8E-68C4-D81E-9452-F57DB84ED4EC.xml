@@ -1,0 +1,19 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="C4DC3C8E-68C4-D81E-9452-F57DB84ED4EC" containerWithKeyObject="0218B350-2617-032C-C0E4-1804C033A965" localFKIndex="8491BC2B-DB2D-4FAF-1055-800DAFBA7E33" name="FK_GVDM_GV">
+<sourceConnName>QLYSINHVIEN</sourceConnName>
+<sourceObjSchema>QLYSINHVIEN</sourceObjSchema>
+<sourceObjName>FK_GVDM_GV</sourceObjName>
+<createdBy>Khanh</createdBy>
+<createdTime>2025-09-16 07:49:12 UTC</createdTime>
+<ownerDesignName>11</ownerDesignName>
+<referredTableLongName>QLYSINHVIEN.GV_QLSV_GIAOVIEN</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>A6F9F0CF-6C08-74E4-68E8-247C07963A56</referredTableID>
+<keyObject>079CCBB4-0327-0E2F-22F8-168F8C429461</keyObject>
+<referredKeyID>079CCBB4-0327-0E2F-22F8-168F8C429461</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>MAGV</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

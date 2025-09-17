@@ -1,0 +1,131 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="096F6BDC-5E88-792A-C0A7-EF8D68A14E20" schemaObject="727838AF-35BB-6730-C32A-4D37F4A5EDF3" name="GV_QLSV_KETQUA">
+<sourceConnName>QLYSINHVIEN</sourceConnName>
+<sourceObjSchema>QLYSINHVIEN</sourceObjSchema>
+<sourceObjName>GV_QLSV_KETQUA</sourceObjName>
+<createdBy>Khanh</createdBy>
+<createdTime>2025-09-16 07:49:10 UTC</createdTime>
+<ownerDesignName>11</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="MAHV" id="EAB05747-C6D7-E8B4-EB44-8AE766D7C80D">
+<sourceConnName>QLYSINHVIEN</sourceConnName>
+<sourceObjSchema>GV_QLSV_KETQUA</sourceObjSchema>
+<sourceObjName>MAHV</sourceObjName>
+<createdBy>Khanh</createdBy>
+<createdTime>2025-09-16 07:49:11 UTC</createdTime>
+<ownerDesignName>11</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>8 BYTE</dataTypeSize>
+<ownDataTypeParameters>8 BYTE,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="46C51441-6227-4922-2D46-88828B2604CD" referredColumn="047D0842-C949-0D81-2744-0E0D951AD7DA"/>
+</associations>
+</Column>
+<Column name="MAMONHOC" id="39B15E80-E67D-22F3-3F88-38306D280F1C">
+<sourceConnName>QLYSINHVIEN</sourceConnName>
+<sourceObjSchema>GV_QLSV_KETQUA</sourceObjSchema>
+<sourceObjName>MAMONHOC</sourceObjName>
+<createdBy>Khanh</createdBy>
+<createdTime>2025-09-16 07:49:11 UTC</createdTime>
+<ownerDesignName>11</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>7 BYTE</dataTypeSize>
+<ownDataTypeParameters>7 BYTE,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="4C490927-83F9-59BC-1581-6FFB9A080CD8" referredColumn="99EB5304-DAFB-CBE9-367C-4B6DD9E53155"/>
+</associations>
+</Column>
+<Column name="LANTHI" id="CBE8A142-6E9A-4149-108E-C8913E281716">
+<sourceConnName>QLYSINHVIEN</sourceConnName>
+<sourceObjSchema>GV_QLSV_KETQUA</sourceObjSchema>
+<sourceObjName>LANTHI</sourceObjName>
+<createdBy>Khanh</createdBy>
+<createdTime>2025-09-16 07:49:11 UTC</createdTime>
+<ownerDesignName>11</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>1</dataTypePrecision>
+<dataTypeScale>0</dataTypeScale>
+<ownDataTypeParameters>,1,0</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="DIEM" id="C6AE5FC8-F8DB-F9D4-1522-F12476EE15BF">
+<sourceConnName>QLYSINHVIEN</sourceConnName>
+<sourceObjSchema>GV_QLSV_KETQUA</sourceObjSchema>
+<sourceObjName>DIEM</sourceObjName>
+<createdBy>Khanh</createdBy>
+<createdTime>2025-09-16 07:49:11 UTC</createdTime>
+<ownerDesignName>11</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT021</logicalDatatype>
+<dataTypePrecision>126</dataTypePrecision>
+<ownDataTypeParameters>,126,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="62E7ED3D-684D-FCC8-EA84-E1AB0BFDF103" name="PK_KQ">
+<sourceConnName>QLYSINHVIEN</sourceConnName>
+<sourceObjSchema>QLYSINHVIEN</sourceObjSchema>
+<sourceObjName>PK_KQ</sourceObjName>
+<createdBy>Khanh</createdBy>
+<createdTime>2025-09-16 07:49:12 UTC</createdTime>
+<ownerDesignName>11</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="EAB05747-C6D7-E8B4-EB44-8AE766D7C80D"/>
+<colUsage columnID="39B15E80-E67D-22F3-3F88-38306D280F1C"/>
+<colUsage columnID="CBE8A142-6E9A-4149-108E-C8913E281716"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="27780151-07C8-861E-08A1-F54596AB6ED2" schemaObject="727838AF-35BB-6730-C32A-4D37F4A5EDF3" name="PK_KQ">
+<sourceConnName>QLYSINHVIEN</sourceConnName>
+<sourceObjSchema>QLYSINHVIEN</sourceObjSchema>
+<sourceObjName>PK_KQ</sourceObjName>
+<createdBy>Khanh</createdBy>
+<createdTime>2025-09-16 07:49:12 UTC</createdTime>
+<ownerDesignName>11</ownerDesignName>
+<indexState>Unique Plain Index</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="EAB05747-C6D7-E8B4-EB44-8AE766D7C80D"/>
+<colUsage columnID="39B15E80-E67D-22F3-3F88-38306D280F1C"/>
+<colUsage columnID="CBE8A142-6E9A-4149-108E-C8913E281716"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="A288D758-179D-7F8A-F2C9-4CE6F745E9B3" name="FK_KQ_HV">
+<createdBy>Khanh</createdBy>
+<createdTime>2025-09-16 07:49:12 UTC</createdTime>
+<ownerDesignName>11</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="EAB05747-C6D7-E8B4-EB44-8AE766D7C80D"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="C2B5F725-554B-BD84-4323-45D9F726F7C8" name="FK_KQ_MH">
+<createdBy>Khanh</createdBy>
+<createdTime>2025-09-16 07:49:12 UTC</createdTime>
+<ownerDesignName>11</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="39B15E80-E67D-22F3-3F88-38306D280F1C"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>
